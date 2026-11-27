@@ -1,4 +1,12 @@
-# Finanças Pro
+<!-- topo:inicio -->
+<p align="center">
+  <img src="./.github/readme/banner.svg" alt="Finanças Pro — Entradas, saídas, metas e gráficos no navegador, com exportação para Excel." width="100%"/>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/HTML-0f172a?style=for-the-badge&logo=html5&logoColor=white" alt="HTML"/> <img src="https://img.shields.io/badge/CSS-0f172a?style=for-the-badge&logo=css3&logoColor=white" alt="CSS"/> <img src="https://img.shields.io/badge/JavaScript-0f172a?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript"/> <img src="https://img.shields.io/badge/Chart.js-0f172a?style=for-the-badge&logo=chartdotjs&logoColor=white" alt="Chart.js"/>
+</p>
+<!-- topo:fim -->
 
 Controle financeiro mensal no navegador: registre entradas e saídas, defina metas e veja para onde o dinheiro está indo.
 
